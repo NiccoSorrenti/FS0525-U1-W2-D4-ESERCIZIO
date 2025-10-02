@@ -137,8 +137,11 @@ check3and7(-8)
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 const reverseString = function(string){
-
+    
+    return string.split("").reverse().join("")
 }
+
+console.log(reverseString("Epicode"));
 
 
 
