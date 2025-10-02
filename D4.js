@@ -152,6 +152,11 @@ console.log(reverseString("Epicode"));
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 
+const upperFirst = function(string){
+
+}
+
+
 /* ESERCIZIO 9
  Scrivi una funzione di nome "cutString", che riceve come parametro una stringa. La funzione deve creare una nuova stringa senza il primo e l'ultimo carattere
  della stringa originale.
@@ -159,8 +164,32 @@ console.log(reverseString("Epicode"));
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 
+const cutString = function(string){
+    if (string.length <= 2) {
+        return ""
+    } else {
+        return string.slice(1, -1)
+    }
+}
+
+console.log(cutString("ciao come stai"));
+
+
+
 /* ESERCIZIO 10
  Scrivi una funzione di nome "giveMeRandom", che accetta come parametro un numero n e ritorna un'array contenente n numeri casuali inclusi tra 0 e 10.
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+
+const giveMeRandom = function(n1){
+    const arrayNumbers = []
+    
+    for (let i = 0; i < n1; i++) {
+        const random = Math.floor(Math.random()*11)
+        arrayNumbers.push(random)
+    }
+    return arrayNumbers
+}
+
+console.log(giveMeRandom(11));
