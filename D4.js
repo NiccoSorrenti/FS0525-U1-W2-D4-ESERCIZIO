@@ -3,13 +3,13 @@
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
-const area = function (n1 = 11, n2 = 12) {
-    areaRettangolo = n1 * n2
+const area = function (n1, n2) {
+    let areaRettangolo = n1 * n2
     console.log("area rettangolo", areaRettangolo);
     
 }
 
-area();
+area(8, 10);
 
 
 
@@ -22,7 +22,7 @@ area();
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 const crazySum = function(n1, n2){
-    somma = n1 + n2
+    let somma = n1 + n2
     if (n1 === n2) {
         console.log(somma *3);        
        return somma * 3;
@@ -45,16 +45,18 @@ crazySum(8, 8)
 const crazyDiff = function(n1, n2 = 19){
     let differenza = Math.abs(n1 - n2)
     if (n1 > 19) {
-        console.log("il risultato è ", differenza);
+        
         
         return differenza * 3
     } else {
-        console.log("il risultato è ", differenza);
+        
         return differenza
     }
 }
 
-crazyDiff(18, 19)
+console.log(crazyDiff(21));
+
+
 
 
 
@@ -125,7 +127,7 @@ const check3and7 = function(n1){
     }
 }
 
-check3and7(-8)
+check3and7(8)
 
 
 
@@ -153,8 +155,16 @@ console.log(reverseString("Epicode"));
 /* SCRIVI QUI LA TUA RISPOSTA */
 
 const upperFirst = function(string){
-
+    const parolaComeArray = string.split(" ")
+    for (let i = 0; i < parolaComeArray.length; i++) {
+        parolaComeArray[i] = parolaComeArray[i].charAt(0).toUpperCase() + parolaComeArray[i].slice(1)
+        
+    }
+    const risultato = parolaComeArray.join(" ")
+    return risultato
 }
+
+console.log(upperFirst("Oggi ho imparato ad usare le funzioni in javascript"))
 
 
 /* ESERCIZIO 9
